@@ -1,0 +1,6 @@
+device_id,lat,lon,zona
+ID_1,-23.55,-46.63,Industrial
+ID_2,-23.56,-46.64,Residencial
+ID_3,-23.54,-46.62,Parque
+ID_4,-23.57,-46.65,Industrial
+ID_5,-23.53,-46.61,Residencial
